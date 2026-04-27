@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  font-family: 'Manrope', 'Avenir Next', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #38505d;
+  background:
+    radial-gradient(circle at top left, rgba(243, 122, 64, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 124, 145, 0.18), transparent 34%),
+    linear-gradient(180deg, #f7f2ea 0%, #f2f5f7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --text-strong: #11202b;
+  --muted: #647986;
+  --accent: #007c91;
+  --accent-strong: #0d5e78;
+  --button-text: #f8fbfc;
+  --panel-bg: rgba(255, 255, 255, 0.76);
+  --panel-border: rgba(17, 32, 43, 0.08);
+  --panel-shadow: 0 20px 45px rgba(17, 32, 43, 0.08);
+  --beacon: #f37a40;
+  --scanner: #007c91;
+  --position: #115c7a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size: 2.75rem 2.75rem;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.85), transparent 85%);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: 'Space Grotesk', 'Avenir Next Condensed', sans-serif;
+  color: var(--text-strong);
+  letter-spacing: -0.04em;
+}
+
+h1 {
+  max-width: 12ch;
+  margin-bottom: 1rem;
+  font-size: clamp(2.6rem, 5vw, 4.7rem);
+  line-height: 0.95;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 2vw, 1.75rem);
+  line-height: 1.05;
+}
+
+#root {
+  width: min(1380px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 2.5rem;
+}
+
+@media (max-width: 760px) {
+  #root {
+    width: min(100%, calc(100% - 1rem));
+    padding: 0.75rem 0 1.5rem;
+  }
+}
